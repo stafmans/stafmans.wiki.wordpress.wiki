@@ -51,12 +51,12 @@ Follow these steps
 
 > If you don’t already have a must-use plugins folder, go to the wp-content directory on your WordPress install and create a sub-directory named mu-plugins. Then, add your my-custom-functions.php file to this directory. Your directory should look like the following:
 
-> /wp-content
-> 	/mu-plugins
-> 		/my-custom-functions.php"
+> /wp-content  
+> 	/mu-plugins  
+> 		/my-custom-functions.php"  
 
 
-> "Option #2: Regular plugin
+> ### Option #2: Regular plugin
 
 > If you’d rather have a plugin that you can activate/deactivate, you can create a regular plugin. The process is much the same as in the previous step. Rather than adding your plugin to the mu-plugins folder, you would add your my-custom-functions.php file to the plugins folder in the wp-content directory.
 
