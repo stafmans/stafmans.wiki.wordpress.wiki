@@ -15,7 +15,6 @@ Follow these steps
     /**  
     * My Custom Functions  
     */  
-``
 
 3. Paste this code in your themes current **functions.php** file  
 
