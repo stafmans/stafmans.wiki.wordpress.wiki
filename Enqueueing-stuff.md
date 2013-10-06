@@ -75,6 +75,7 @@ By default your script will be placed in the <head >, but it is better to place 
  
 This is Optional  
 Default: false  
+
 As you can see, all of the parameters except $handle are optional. At first glance this may seem odd. Especially the $scr parameter. How can WordPress locate the script without a url?  
 The reason behind this is that WordPress comes with scripts built in. For example jQuery is part of the WordPress core, and the WordPress development team made it super simple to load these built in scripts. All you have to do is pass the script’s handle to wp_enqueue_script.  
 
