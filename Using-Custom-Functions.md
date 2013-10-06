@@ -43,8 +43,9 @@ Follow these steps
     /* Place custom code above this line. */  
     ?>  
 
+---
 > ### Option #1: “Must-Use” plugin
-===
+
 > Not many WordPress users are aware of what’s called the mu-plugins folder. WordPress doesn’t even ship with this folder by default, so it’s a bit of a hidden gem that I wish more folks knew about. Traditionally, it’s been thought of as part of the multi-site (old WordPress MU) setup by many people, but this folder works for single-site installs too.
 
 > The “mu” in the mu-plugins folder name stands for “must use.” What this means is that any plugins in this folder automatically run on all sites (single site or all sites on a multi-site install). There’s no need to activate them. They just run. This should feel familiar to those of you that are used to having code that just runs when adding it to your theme’s functions.php.
@@ -55,9 +56,9 @@ Follow these steps
          /mu-plugins  
             /my-custom-functions.php  
 
-
+---
 > ### Option #2: Regular plugin
-===
+
 > If you’d rather have a plugin that you can activate/deactivate, you can create a regular plugin. The process is much the same as in the previous step. Rather than adding your plugin to the mu-plugins folder, you would add your my-custom-functions.php file to the plugins folder in the wp-content directory.
 
 > Your file and directory structure would look like the following:
