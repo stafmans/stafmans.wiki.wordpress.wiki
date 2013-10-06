@@ -16,7 +16,7 @@ Follow these steps
     */  
   
 
-3    Paste this code in your themes current **functions.php** file  
+3.    Paste this code in your themes current **functions.php** file  
 
 
     // Add My Custom Functions File  
