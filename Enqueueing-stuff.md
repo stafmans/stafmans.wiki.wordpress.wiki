@@ -26,5 +26,57 @@ If you’re loading locally from your server you shouldn’t hard code the URL f
 		<?php wp_enqueue_script('myscript', get_template_directory_uri().'/js/myScript.js'__FILE__); // get_template_directory_uri() ?>  
 		<?php wp_enqueue_script('myscript', plugins_url('/myPlugin/js/myScript.js'__FILE__)); // plugins_url ?>  
 
+If you’re loading your script from another server. For example, loading the jQuery Library from the Google CDN. You just put the URL of the file to be loaded.
 
-...nog afmaken
+		<?php wp_enqueue_script('myscript', 'https://www.url/of/file/script.js'__FILE__); ?>  
+                  
+This is Optional  
+Default: false  
+
+**$deps**  
+This is an array that handles any script dependencies. For example, is your fade.js script requires jQuery to run. This parameter will associate your script to the jQuery Library.  
+You use “false” if you don’t want to use this parameter, but want to use other parameters.
+
+		<?php wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), false, '3.1' ); ?>  
+                  
+The required script must be loaded first.  
+You use the required script’s handle for the array.  
+
+		<?php   
+		wp_enqueue_script('jquerylib', 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js');  
+		wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array('jquerylib'));  
+		?>  
+                  
+This is Optional  
+Default: array()  
+
+**$ver**  
+This is the version of your script.  
+The version is concatenated to the end of the path as a query string. The version can be the version number, false, or NULL.  
+If you use false for the version. The WordPress version will be used.  
+If you use NULL. Nothing will be used as a version. This is not recommended by the WordPress Function Reference.  
+If you don’t use the $ver parameter.The WordPress version will be used by default.  
+
+		<?php wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), false, '1.0' ); ?>  
+                  
+This is Optional  
+Default: false  
+
+**$in_footer**  
+This will determine where your script is place on the page.  
+This parameter is a boolean (“true” or “false”)  
+By default your script will be placed in the <head >, but it is better to place it right before the close of the <body > tag. This is accomplished by passing “true” to the parameter.  
+
+		<?php  
+		wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array(), 'version', false ); // placed in the head  
+		wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array(), 'version', true ); // placed before body close tag  
+		?>  
+ 
+This is Optional  
+Default: false  
+As you can see, all of the parameters except $handle are optional. At first glance this may seem odd. Especially the $scr parameter. How can WordPress locate the script without a url?  
+The reason behind this is that WordPress comes with scripts built in. For example jQuery is part of the WordPress core, and the WordPress development team made it super simple to load these built in scripts. All you have to do is pass the script’s handle to wp_enqueue_script.  
+
+		<?php wp_enqueue_script('jquery'); ?>  
+
+For the complete list of built in WordPress scripts and thier handles.Take a look at the WordPress Function Reference.  
