@@ -17,6 +17,7 @@ The wp_enqueue_script function itself is pretty straight forward, so let’s tak
 This is the handle (the name) of the script to be loaded. It should be in all lower case.  
 This is Required  
 Default: None  
+
 **$scr**  
 This is the URL of the script.  
 If you’re loading locally from your server you shouldn’t hard code the URL for scripts on your server. It’s better to use content_url, bloginfo("template_url"), or get_template_directory_uri() (recommended by the WordPress Function Reference) for themes, and plugins_url for plugins.  
