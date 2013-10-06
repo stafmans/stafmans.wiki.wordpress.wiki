@@ -17,13 +17,13 @@ Follow these steps
 
 3. Paste this code in your themes current **functions.php** file  
 
-     // Add My Custom Functions File  
-     include_once( get_stylesheet_directory() . '/lib/my_functions.php' );  
+    // Add My Custom Functions File  
+    include_once( get_stylesheet_directory() . '/lib/my_functions.php' );  
 
 
-***********************************************************************
 
-Justin Tadlocks Plugin approach: http://justintadlock.com/archives/2011/02/02/creating-a-custom-functions-plugin-for-end-users
+## Justin Tadlocks Plugin approach
+[http://justintadlock.com/archives/2011/02/02/creating-a-custom-functions-plugin-for-end-users](http://justintadlock.com/archives/2011/02/02/creating-a-custom-functions-plugin-for-end-users)
 
 Justin Tadlock additional information: http://justintadlock.com/archives/2010/12/30/wordpress-theme-function-files
 
