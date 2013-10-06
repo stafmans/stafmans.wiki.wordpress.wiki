@@ -43,7 +43,7 @@ Follow these steps
     /* Place custom code above this line. */  
     ?>  
 
-> "Option #1: “Must-Use” plugin
+> ### Option #1: “Must-Use” plugin
 
 > Not many WordPress users are aware of what’s called the mu-plugins folder. WordPress doesn’t even ship with this folder by default, so it’s a bit of a hidden gem that I wish more folks knew about. Traditionally, it’s been thought of as part of the multi-site (old WordPress MU) setup by many people, but this folder works for single-site installs too.
 
@@ -54,6 +54,7 @@ Follow these steps
 > /wp-content
 > 	/mu-plugins
 > 		/my-custom-functions.php"
+
 
 > "Option #2: Regular plugin
 
