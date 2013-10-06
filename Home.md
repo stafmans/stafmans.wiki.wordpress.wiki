@@ -18,3 +18,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Making Plugins: basics]]  
 [[Making Widgets: basics]]  
+
+[[Type: Font-Face]]  
+[[Type: Icon Fonts with Font-Face]]  
+[[Type: Google Fonts]]  
+[[Type: Cufon Fonts]]  
