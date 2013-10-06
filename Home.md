@@ -8,6 +8,6 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Minimal Wordpress Theme Structure]]  
 [[Custom Styles]]  
-[[Custom Functions]]  
+[[Using Custom Functions]]  
 [[Enqueueing Stuff]]  
 
