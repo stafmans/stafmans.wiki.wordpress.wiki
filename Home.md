@@ -6,8 +6,15 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ## Basic Subjects
 
-[[Minimal Wordpress Theme Structure]]  
-[[Custom Styles]]  
+[[Using Custom Styles]]  
 [[Using Custom Functions]]  
 [[Enqueueing Stuff]]  
+[[Using jQuery and javascripts]]
 
+[[Theme development: Minimal Structure]]
+[[Theme development: Structure]]  
+[[Theme development: Migrating to Wordpress]]
+[[Theme development: Widgetizing a theme]]  
+
+[[Making Plugins: basics]]
+[[Making Widgets: basics]]  
