@@ -6,8 +6,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ## Basic Subjects
 
-[[Minimal Wordpress Theme Structure]]
-[[Custom Styles]]
-[[Custom Functions]]
-[[Enqueueing Stuff]]
+[[Minimal Wordpress Theme Structure]]  
+[[Custom Styles]]  
+[[Custom Functions]]  
+[[Enqueueing Stuff]]  
 
