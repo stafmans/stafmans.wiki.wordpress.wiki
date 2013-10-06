@@ -8,6 +8,7 @@ Here I collected material on use of custom functions in Wordpress. My goal is fi
 Follow these steps  
 1. Create a folder within your child theme named “**lib**”  
 2. Within the new “lib” folder, create a file named “**my_functions.php**”  
+
 ``
     // my_functions.php initial content  
     <?php  
@@ -15,10 +16,13 @@ Follow these steps
     * My Custom Functions  
     */  
 ``
+
 3. Paste this code in your themes current **functions.php** file  
 
+``
     // Add My Custom Functions File  
     include_once( get_stylesheet_directory() . '/lib/my_functions.php' );  
+``
 
 
 
