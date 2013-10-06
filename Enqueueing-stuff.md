@@ -220,8 +220,8 @@ It’s actually very simple. Just write your script function just like the on we
 That’s it, now your script will only load when you go to you plugin’s admin page.  
 
 ## Conclusion
-I hope this will help you better understand Enqueue Scripts within WordPress, so now you can get out there and load some scripts of your own! If there is anything you don’t understand or would like to read up on. I recommend visiting the WordPress Codex. Here’s a list of some other relevant codex links for ya as well:  
-*   Function Reference/wp enqueue script
-*   Function Reference/wp register script
-*   Function Reference/wp deregister script
-*   Function Reference/wp dequeue script
+I hope this will help you better understand Enqueue Scripts within WordPress, so now you can get out there and load some scripts of your own! If there is anything you don’t understand or would like to read up on. I recommend visiting the [Wordpress Codex](http://codex.wordpress.org). Here’s a list of some other relevant codex links for ya as well:  
+*   [Function Reference/wp enqueue script](http://codex.wordpress.org/Function_Reference/wp_enqueue_script)
+*   [Function Reference/wp register script](http://codex.wordpress.org/Function_Reference/wp_register_script)
+*   [Function Reference/wp deregister script](http://codex.wordpress.org/Function_Reference/wp_deregister_script)
+*   [Function Reference/wp dequeue script](http://codex.wordpress.org/Function_Reference/wp_dequeue_script)
