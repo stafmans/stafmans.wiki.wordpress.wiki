@@ -66,7 +66,7 @@ Default: false
 **$in_footer**  
 This will determine where your script is place on the page.  
 This parameter is a boolean (“true” or “false”)  
-By default your script will be placed in the <head >, but it is better to place it right before the close of the <body > tag. This is accomplished by passing “true” to the parameter.  
+By default your script will be placed in the \<head\>, but it is better to place it right before the close of the <body > tag. This is accomplished by passing “true” to the parameter.  
 
 		<?php  
 		wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array(), 'version', false ); // placed in the head  
