@@ -82,3 +82,147 @@ The reason behind this is that WordPress comes with scripts built in. For exampl
 		<?php wp_enqueue_script('jquery'); ?>  
 
 For the complete list of built in WordPress scripts and thier handles.Take a look at the WordPress Function Reference.  
+
+## Using Enqueue Script with Your WordPress Theme
+Now that you understand the parts of wp_enqueue_script. Let’s look at how you actually use this with your WordPress theme.
+### First Things First
+There are other WordPress functions that you need to know before you can start enqueing scripts properly.
+
+**wp_register_script**  
+The wp_register_script function is used to register your script with WordPress. What this means is, you will be able to use wp_enqueue_script for your scripts just like the built in scripts that come with WordPress  
+The parameter structure for wp_register_script is exactly the same as the wp_enqueue_script structure, so I’m not going to go over it again. You can reference the section above if needed.  
+Just set up wp_register_script just as you would for wp_enqueue_script. Then enqueue the script with wp_enqueue_script by passing the handle to it.  
+
+    <?php  
+    wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array(), 'version', false );  
+    wp_enqueue_script('myscript');  
+    ?>  
+                  
+**wp_deregister_script** 
+The wp_deregister_script removes a registered script.
+All you need to do is pass the handle to it.
+
+    <?php wp_deregister_script('myscript'); ?>  
+                  
+**wp_deregister_script**
+The wp_dequeue_script removes a registered script.
+All you need to do is pass the handle to it.
+
+    <?php wp_dequeue_script('myscript'); ?>  
+                  
+### Loading Your Scripts
+The easiest way to load your script is to place the wp_enqueue_script where ever you want it on your page.
+
+    <?php wp_enqueue_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), false, '1.0' ); ?>  
+    <?php wp_head(); ?>  
+
+Easy enough, just not to elegant. A better way, is to use your function.php file to load your scripts. To do this you need to make a custom function. Then use add_action to initialize your function.
+
+    <?php   
+    function load_my_scripts() {  
+        wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), false, '1.0', true );  
+        wp_enqueue_script('myscript');  
+    }  
+    add_action('init', 'load_my_scripts');  
+    ?>  
+
+Line 2 creates a function called load_my_scripts  
+Line 3 registers the script myscript  
+Line 4 enqueues the script myscript  
+Line 6 initializes the function load_my_scripts  
+
+The script we just loaded needs the current version jQuery to run, so let’s deregister the default version that comes with WordPress add the new version to our function.
+
+    <?php   
+    function load_my_scripts() {  
+        wp_deregister_script( 'jquery' );  
+        wp_register_script('jquery', 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js');  
+        wp_enqueue_script('jquery');  
+        wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array("jquery"), '1.0', true );  
+        wp_enqueue_script('myscript');  
+    }  
+    add_action('init', 'load_my_scripts');  
+    ?>  
+
+Line 2 deregisters the default jQuery that comes with WordPress  
+Line 3 registers another version of jQuery  
+Line 4 enqueues the script myscript  
+
+OK, good practices for WordPress coding dictates we need to check if a function exists before we run it. This is accomplished like this.
+
+    <?php   
+    if (function_exists('functionName')) {  
+    }  
+    ?>  
+
+This checks if your function already exists.If it doesn’t, it’ll run your function.  
+Let’s add this to our load_my_scripts function
+
+    <?php   
+    if (function_exists('load_my_scripts')) {  
+        function load_my_scripts() {  
+            wp_deregister_script( 'jquery' );  
+            wp_register_script('jquery', 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js');  
+            wp_enqueue_script('jquery');  
+            wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array('jquery'), '1.0', true );  
+            wp_enqueue_script('myscript');  
+        }  
+    }  
+    add_action('init', 'load_my_scripts');  
+    ?>  
+
+Now, if you go to your admin page you don’t want your script to load. It might cause a conflict and break the admin page. A general rule of thumb is that you don’t want your custom scripts to load in the admin page. Scripts for plugins is a different story. I’ll go over that later.
+We’re going to check if the page loaded is not the admin page with !is_admin(). If it’s not, our scripts will load.
+
+    <?php   
+    if (!is_admin()) {  
+    }  
+    ?>  
+
+Now the function looks like this.  
+
+    <?php   
+    if (function_exists('load_my_scripts')) {  
+        function load_my_scripts() {  
+            if (!is_admin()) {  
+            wp_deregister_script( 'jquery' );  
+            wp_register_script('jquery', 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js');  
+            wp_enqueue_script('jquery');  
+            wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array('jquery'), '1.0', true );  
+            wp_enqueue_script('myscript');  
+            }  
+        }  
+    }  
+    add_action('init', 'load_my_scripts');  
+    ?>  
+
+There you go. A nice template for you to use for you to enqueue scripts.  
+
+## Using Enqueue Script for Your Plugins
+OK, now that you got that down. Let’s add a script that will only load on your plugin’s admin page.  
+It’s actually very simple. Just write your script function just like the on we did in the previous section in your plugin’s file. Only now instead of using ‘init’ in the add_action, use ‘admin_init’.  
+
+    <?php   
+    if (function_exists('load_my_scripts')) {  
+        function load_my_scripts() {  
+            if (!is_admin()) {  
+            wp_deregister_script( 'jquery' );  
+            wp_register_script('jquery', 'https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js');  
+            wp_enqueue_script('jquery');  
+            wp_register_script('myscript', bloginfo('template_url').'/js/myScript.js'__FILE__), array('jquery'), '1.0', true );  
+            wp_enqueue_script('myscript');  
+            }  
+        }  
+    }  
+    add_action('admin_init', 'load_my_scripts');  
+    ?>  
+
+That’s it, now your script will only load when you go to you plugin’s admin page.  
+
+## Conclusion
+I hope this will help you better understand Enqueue Scripts within WordPress, so now you can get out there and load some scripts of your own!  
+If there is anything you don’t understand or would like to read up on. I recommend visiting the WordPress Codex. Here’s a list of some other relevant codex links for ya as well:  
+*   Function Reference/wp enqueue script
+*   Function Reference/wp register script
+*   Function Reference/wp deregister script
+*   Function Reference/wp dequeue script
