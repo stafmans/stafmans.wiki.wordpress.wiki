@@ -21,7 +21,7 @@ Follow these steps
     include_once( get_stylesheet_directory() . '/lib/my_functions.php' );  
 
 ## Justin Tadlocks Plugin approach
-[Link to Justins article about custom functions plugin](http://justintadlock.com/archives/2011/02/02/creating-a-custom-functions-plugin-for-end-users)
+[Link to Justins article about custom functions plugin](http://justintadlock.com/archives/2011/02/02/creating-a-custom-functions-plugin-for-end-users)  
 [Additional article about functions](http://justintadlock.com/archives/2010/12/30/wordpress-theme-function-files)
 
 > "Creating a custom functions plugin
