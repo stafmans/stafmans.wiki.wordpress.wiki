@@ -5,7 +5,7 @@ Here I collected material on use of custom functions in Wordpress. My goal is fi
 
 > "At times you may need to add code to your themes functions.php file. I personally like to keep my functions file and other theme files as clean and organized as possible."
 
-Follow these steps  
+Follow these 3 steps  
 1    Create a folder within your child theme named “**lib**”  
 2    Within the new “lib” folder, create a file named “**my_functions.php**”  
  
