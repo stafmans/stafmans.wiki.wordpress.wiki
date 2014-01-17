@@ -9,7 +9,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Using Custom Styles]]  
 [[Using Custom Functions]]  
 [[Enqueueing Stuff]]  
-[[Using jQuery and javascripts]]  
+[[Using jQuery and javascripts]]
+[[Using jQuery in Wordpress: deal with noConflict mode]] 
 
 [[Theme development: Minimal Structure]]  
 [[Theme development: Structure]]  
