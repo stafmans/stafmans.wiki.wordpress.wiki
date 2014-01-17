@@ -13,14 +13,14 @@ function load_jquery() {
 }`
 
 # Using No Conflict Mode
-
 As WordPress loads jQuery in No Conflict Mode, it is important that we have coded our jQuery-dependant scripts correctly to accommodate this. This is really simple.
 
 If you want your code to be executed after the document has been loaded, use the code below.
 
-jQuery(document).ready(function($) {
+`jQuery(document).ready(function($) {
     // Code here will be executed on document ready. Use $ as normal.
-});
+});`
+
 If your code is to be executed in an anonymous function, make sure you pass jQuery as an argument as outlined below.
 
 (function($) {
