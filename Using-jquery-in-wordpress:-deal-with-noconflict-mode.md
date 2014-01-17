@@ -5,7 +5,7 @@ You’d be surprised, but even today many developers are loading jQuery within W
 As a plugin and/or theme developer, it is your responsibility to use jQuery correctly within your projects. Not doing so will cost you time & effort debugging conflicts, and your users won’t like you for it (I’ve been there, it’s not pleasant). There are no excuses, do it correctly. This is how.
 
 # Loading jQuery
-Probably the most common mistake developers make is loading jQuery by printing the "&lt;script&rt;" tag into the header. Never do this! If you do, any plugin/theme that requires jQuery will be broken as a result of your mess. This is because jQuery will be loaded twice, which will throw errors and break stuff. Instead, use the PHP code below.
+Probably the most common mistake developers make is loading jQuery by printing the "&lt;script\>" tag into the header. Never do this! If you do, any plugin/theme that requires jQuery will be broken as a result of your mess. This is because jQuery will be loaded twice, which will throw errors and break stuff. Instead, use the PHP code below.
 
 ```
 add_action( 'wp_enqueue_script', 'load_jquery' );
