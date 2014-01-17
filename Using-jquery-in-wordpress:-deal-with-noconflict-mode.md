@@ -19,22 +19,27 @@ As WordPress loads jQuery in No Conflict Mode, it is important that we have code
 
 If you want your code to be executed after the document has been loaded, use the code below.
 
-`jQuery(document).ready(function($) {
+```
+jQuery(document).ready(function($) {
     // Code here will be executed on document ready. Use $ as normal.
-});`
+});
+```
 
 If your code is to be executed in an anonymous function, make sure you pass jQuery as an argument as outlined below.
 
+```
 (function($) {
    // Your jQuery code goes here. Use $ as normal.
 })(jQuery);
+```
+
 And that’s it!
 
-What if I need a specific version of jQuery only?
+## What if I need a specific version of jQuery only?
 
 Then your script shouldn’t be included in a WordPress plugin or theme. If you can’t support future versions of jQuery, then you’re plugin/theme is going to cause problems in the future. One of the biggest problems WordPress faces is the “fear” of updating, and the process of picking up the pieces of old, defunct plugins after the damage has been done. If you’re forcing users to use a specific version of jQuery, despite what other plugins/themes require, you’re adding to the problem.
 
-What about loading jQuery from Google CDN?
+## What about loading jQuery from Google CDN?
 
 A lot of people do this for various different reasons. In-fact, I have too in the past. But having learnt from my own experiences, I’d recommend you don’t do it. As mentioned, WordPress loads jQuery in No Conflict Mode, jQuery loaded from Google doesn’t. This will cause problems.
 
