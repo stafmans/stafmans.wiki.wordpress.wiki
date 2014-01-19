@@ -10,5 +10,5 @@
 8. If you want a single page effect, open your single page file and add the info there
 
 ### Question: where to put css?
-Thank you so much for getting back to me! All your suggestions worked, the only thing is that I don’t understand is where I copy the css then to when I link the html id to the css. Do I create a new file or add it to my existing main stylesheet?
-### Answer: When assigning classes inside your HoverAlls call it will use the classes available, so you can place your styles in whatever stylesheet you want – as long as that page is loading it.
+Thank you so much for getting back to me! All your suggestions worked, the only thing is that I don’t understand is where I copy the css then to when I link the html id to the css. Do I create a new file or add it to my existing main stylesheet?  
+**Answer:** _When assigning classes inside your HoverAlls call it will use the classes available, so you can place your styles in whatever stylesheet you want – as long as that page is loading it._
