@@ -26,3 +26,6 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Type: Cufon Fonts]]  
 
 [[Plugins: Hoveralls in wordpress]]  
+
+[[Snippets: auto update copyright year]]  
+
