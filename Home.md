@@ -27,7 +27,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Plugins: Hoveralls in wordpress]]  
 
-[[Effects: Hover Image Captions]]
+[[Effects: Hover Image Captions]]  
 
 [[Snippets: auto update copyright year]]  
 
