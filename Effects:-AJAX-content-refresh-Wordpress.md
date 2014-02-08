@@ -4,12 +4,12 @@ source: [Tuts+ AJAX & Wordpress pagination tutorial](http://code.tutsplus.com/ar
 
 1. Insert HTML snippet in a Wordpress page  
 
-`
+```
 <p><input type="hidden" name="GreetingAll" id="GreetingAll" value="Hello Everyone!" />
   <input type="submit" id="PleasePushMe" />
   <div id="test-div1">
   </div></p>
-`
+```
 
 2. Create a my.js file  
 3. Enqueue the my.js file  
