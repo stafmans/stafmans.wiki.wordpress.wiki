@@ -2,7 +2,7 @@ source: [Tuts+ AJAX & Wordpress pagination tutorial](http://code.tutsplus.com/ar
 
 ### Part 1: Little test within a Wordpress page  
 
-1. Insert HTML snippet in a Wordpress page  
+#### 1. Insert HTML snippet in a Wordpress page  
 
 ```
 <p><input type="hidden" name="GreetingAll" id="GreetingAll" value="Hello Everyone!" />
@@ -11,11 +11,11 @@ source: [Tuts+ AJAX & Wordpress pagination tutorial](http://code.tutsplus.com/ar
   </div></p>
 ```
 
-2. Create a my.js file  
+#### 2. Create a my.js file  
 
 Create this file preferrably in a /js subfolder.  
 
-3. Enqueue the my.js file in functions.php  
+#### 3. Enqueue the my.js file in functions.php  
 
 ```
 function add_myjavascript(){
@@ -24,7 +24,7 @@ function add_myjavascript(){
   add_action( 'init', 'add_myjavascript' );<p></p>
 ```
 
-4. Insert AJAX function in my.js file  
+#### 4. Insert AJAX function in my.js file  
 
 ```
 jQuery(document).ready(function() {
@@ -48,7 +48,7 @@ jQuery("#PleasePushMe").click(function(){ jQuery.ajax({
   });
 ```
 
-5. Create function and action in function.php  
+#### 5. Create function and action in function.php  
 
 ```
 function MyAjaxFunction(){
@@ -64,3 +64,6 @@ function MyAjaxFunction(){
 ```
 
 ### Part 2: AJAX Page Navigation  
+
+
+
