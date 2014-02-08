@@ -107,6 +107,52 @@ In single.php or page.php or index.php.
  </div>
 ```
 
+### Part 3: Some Best Practices for AJAX in Wordpress
 
+**Always use wp_localize_script() to declare the JavaScript global variables**  
 
+```
+// code to embed th  java script file that makes the Ajax request
+wp_enqueue_script( 'ajax-request', plugin_dir_url( __FILE__ ) . 'js/ajax.js', array( 'jquery' ) );
+   
+  // code to declare the URL to the file handling the AJAX request <p></p>
+wp_localize_script( 'ajax-request', 'MyAjax', array( 'ajaxurl' => admin_url( 'admin-ajax.php' ) ) );
+```
 
+**Always use admin-ajax.php to handle the AJAX requests**
+All the AJAX requests should be directed to wp-admin/admin-ajax.php. While using this, there is a required parameter for the requests sent to the admin-ajax. This action parameter will execute one of these hooks depending on whether the user is logged in or not.  
+
+```
+// when the user is logged in
+do_action( 'wp_ajax_nopriv_' . $_REQUEST['action'] );
+ 
+// when the user is not logged in:
+do_action( 'wp_ajax_' . $_POST['action'] );
+```
+
+**You can use the in built jQuery Form plugin to submit forms in your WordPress page.**
+You will generally use Ajax to avoid page reloading when your are submitting forms in WordPress. To make it more efficient you can use the Jquery plugin to handle the Ajax Form submission. You can use the handler: **jquery-form**  
+
+```
+wp_enqueue_script( 'json-form' );
+```
+
+Now submit the form using Ajax
+
+```
+jQuery('#form').ajaxForm({
+  data: {
+  // Here you can include additional data along with the form fields
+  },
+  dataType: 'json',
+  beforeSubmit: function(formData, jqForm, options) {
+  // optional data processing before submitting the form
+  },
+  success : function(responseText, statusText, xhr, $form) {
+  }
+  });
+```
+
+### Conclusion
+
+Using Ajax you can make your site more interactive and user friendly. Its highly recommendable to use Ajax while developing your own plugins and Themes. However, its very important to implement Ajax correctly and securely else it may be disastrous.  
