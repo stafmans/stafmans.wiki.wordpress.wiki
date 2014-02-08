@@ -153,6 +153,9 @@ jQuery('#form').ajaxForm({
   });
 ```
 
+**Please be careful with default jQuery JSON Parsing!**
+In jQuery version 1.3.2 or earlier, eval is used to convert a JSON string into an object. It may be fast but it’s not safe. The best way is to include the latest version of Jquery while working.  
+
 ### Conclusion
 
 Using Ajax you can make your site more interactive and user friendly. Its highly recommendable to use Ajax while developing your own plugins and Themes. However, its very important to implement Ajax correctly and securely else it may be disastrous.  
