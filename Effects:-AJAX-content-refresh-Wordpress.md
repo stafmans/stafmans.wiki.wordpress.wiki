@@ -153,7 +153,7 @@ jQuery('#form').ajaxForm({
   });
 ```
 
-**Please be careful with default jQuery JSON Parsing!**
+**Please be careful with default jQuery JSON Parsing!**  
 In jQuery version 1.3.2 or earlier, eval is used to convert a JSON string into an object. It may be fast but it’s not safe. The best way is to include the latest version of Jquery while working.  
 
 ### Conclusion
