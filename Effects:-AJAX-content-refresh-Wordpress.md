@@ -65,5 +65,48 @@ function MyAjaxFunction(){
 
 ### Part 2: AJAX Page Navigation  
 
+#### 1. Check or create pagination links  
+
+For single post navigation single.php, for blog page page.php or index.php
+
+```
+<ul id='PaginationExample'>
+  <li><?php next_posts_link('&laquo; Older Entries') ?></li>
+  <li><?php previous_posts_link('Newer Entries &raquo;') ?></li>
+  </ul>
+```
+
+#### 2. AJAX content refresh function for my.js  
+
+```
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function(){
+jQuery('#PaginationExample a').live('click', function(e){
+  e.preventDefault();
+  var link = jQuery(this).attr('href');
+  jQuery('#ID').html('Loading...');
+  jQuery('#ID').load(link+' #contentInner');
+   
+  });
+   
+  });
+  </script>
+```
+
+Change the #ID with the ID of the div wrapping the #contentInner div of your page (the div holding your content) and add the code in the header.php file of your theme.
+
+#### 3. Check of create DIVs  
+
+In single.php or page.php or index.php.  
+
+```
+<div id='mycontent'>
+ <div id='contentInner'>
+ All the Posts & navigations are located here
+ </div>
+ </div>
+```
+
+
 
 
