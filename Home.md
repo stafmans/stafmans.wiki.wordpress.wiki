@@ -29,6 +29,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Effects: Hover Image Captions]]  
 [[Effects: AJAX content refresh Wordpress]]  
+[[Effects: AJAXify Wordpress theme]]  
 
 [[Snippets: auto update copyright year]]  
 
