@@ -33,36 +33,41 @@ For more information about **wp_enqueue_script()**, please read the Codex.
 
 #### Step 3. Implement AJAX code
 
-3.1. Get site url and place holder
+##### 3.1. Get site url and place holder
 
-Now open the ajax.js file inside thematic-child/js folder. We start our code with:
+Now open the `ajax.js` file inside `thematic-child/js` folder. We start our code with:
 
+```
 jQuery(document).ready(function($){
 var $mainContent = $("#container"),
 siteUrl ="http://"+ top.location.host.toString(),
 url ='';
 // more code here
 });
+```
+
 Note that jQuery need to be used in noConflict mode, so I pass the $ symbol as a function’s argument to make sure it can be used inside function (for ease, of course).
 
-We get the place holder of our main content, which is #container in Thematic. It might be different if you use another theme. To know this section, you can use Firebug to find as in the following screenshot:
+We get the place holder of our main content, which is `#container` in Thematic. It might be different if you use another theme. To know this section, you can use your browsers development tools.
 
-firebug How To AJAXify WordPress Theme
-To get internal links, we need to know our site url, which is stored in siteUrl variable.
+To get internal links, we need to know our site url, which is stored in `siteUrl` variable.
 
-3.2. Add event listener to internal links’ click
+##### 3.2. Add event listener to internal links’ click
 
 After that, we will add an event to internal links’ click, which will change the url’s hash:
 
+```
 $(document).delegate("a[href^='"+siteUrl+"']:not([href*=/wp-admin/]):not([href*=/wp-login.php]):not([href$=/feed/])","click",function(){
 location.hash =this.pathname;
 returnfalse;
 });
+```
+
 The selector looks so complicated, doesn’t it? Don’t worry, it has the following parts:
 
-a[href^='"+siteUrl+"']: which means all links that begin with our site’s url (internal links)
-:not([href*=/wp-admin/]): the links don’t contain /wp-admin/ string (the links in admin dashboard). This might be the Edit post link or link to user’s profile in comment form
-:not([href*=/wp-login.php]): the login/logout link, of course we don’t want to load content via ajax from these pages
+* `a[href^='"+siteUrl+"']`: which means all links that begin with our site’s url (internal links)
+* `:not([href*=/wp-admin/])`: the links don’t contain /wp-admin/ string (the links in admin dashboard). This might be the Edit post link or link to user’s profile in comment form
+* `:not([href*=/wp-login.php])`: the login/logout link, of course we don’t want to load content via ajax from these pages
 :not([href$=/feed/]): and the last is feed links. This maybe the content feed link, comment feed link of whole blog or particular post. We don’t want to load content via ajax from these pages, too
 So, when we click on an internal link, which is not admin link, login link or feed link, we’ll change the url’s hash to link’s pathname. For example, if our link is http://localhost/wp/a-paginated-post/, then when it’s clicked, the location will be http://localhost/wp/#/wp/a-paginated-post/.
 
