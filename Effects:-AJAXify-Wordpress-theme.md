@@ -10,25 +10,28 @@ I use a blank Thematic child theme as my test theme. Just download Thematic them
 
 #### Step 1. Create needed javascript files
 
-To support back/forward buttons while using AJAX, I’ll use the jQuery hashchange event plugin by Ben Alman, you can grab it here. After downloading, create a folder js inside theme folder (which is `thematic-child/js` in my test) and move the javascript file into it.
+To support back/forward buttons while using AJAX, I’ll use the jQuery hashchange event plugin by Ben Alman, you can grab it here. After downloading, create a folder `js` inside theme folder (which is `thematic-child/js` in my test) and move the javascript file into it.
 
-We will use a custom javascript code, so make a blank javascript file called ajax.js in the folder thematic-child/js. Our AJAX code will be put in this file.
+We will use a custom javascript code, so make a blank javascript file called ajax.js in the folder `thematic-child/js`. Our AJAX code will be put in this file.
 
-Step 2. Register scripts in WordPress theme
+#### Step 2. Register scripts in WordPress theme
 
 To ajaxify WordPress theme, first we need to include javascript files above into our theme by using function wp_enqueue_script(). Put the following code into the functions.php file:
 
+```
 if(! is_admin())
 {
 $url = get_stylesheet_directory_uri().'/js/';
 wp_enqueue_script('hash-change',"{$url}jquery.ba-hashchange.min.js", array('jquery'),'',true);
 wp_enqueue_script('ajax-theme',"{$url}ajax.js", array('hash-change'),'',true);
 }
+```
+
 The first line will register the hash-change script, which needs jQuery library. The second line will register our AJAX script (which I call ajax-theme), it needs jQuery and hash-change scripts. Both scripts are located in the footer for better performance.
 
-For more information about wp_enqueue_script(), please read the Codex.
+For more information about **wp_enqueue_script()**, please read the Codex.
 
-Step 3. Implement AJAX code
+#### Step 3. Implement AJAX code
 
 3.1. Get site url and place holder
 
