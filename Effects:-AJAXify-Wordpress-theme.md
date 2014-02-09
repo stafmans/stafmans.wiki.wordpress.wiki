@@ -68,33 +68,41 @@ The selector looks so complicated, doesn’t it? Don’t worry, it has the follo
 * `a[href^='"+siteUrl+"']`: which means all links that begin with our site’s url (internal links)
 * `:not([href*=/wp-admin/])`: the links don’t contain /wp-admin/ string (the links in admin dashboard). This might be the Edit post link or link to user’s profile in comment form
 * `:not([href*=/wp-login.php])`: the login/logout link, of course we don’t want to load content via ajax from these pages
-:not([href$=/feed/]): and the last is feed links. This maybe the content feed link, comment feed link of whole blog or particular post. We don’t want to load content via ajax from these pages, too
-So, when we click on an internal link, which is not admin link, login link or feed link, we’ll change the url’s hash to link’s pathname. For example, if our link is http://localhost/wp/a-paginated-post/, then when it’s clicked, the location will be http://localhost/wp/#/wp/a-paginated-post/.
+* `:not([href$=/feed/])`: and the last is feed links. This maybe the content feed link, comment feed link of whole blog or particular post. We don’t want to load content via ajax from these pages, too  
 
-The return function prevent browser to go to original link.
+So, when we click on an internal link, which is not admin link, login link or feed link, we’ll change the url’s hash to link’s pathname. For example, if our link is `http://localhost/wp/a-paginated-post/`, then when it’s clicked, the location will be `http://localhost/wp/#/wp/a-paginated-post/`.
 
-In this script, I use the delegate() function to add event listener to click event. This method is implemented in jQuery 1.4 and is recommended instead of using live() function. Unfortunately jQuery 1.4 is included only since WordPress 3.0, so if you’re using WordPress 2.9.x and ealier, use the live() method instead of:
+The return function **prevent** browser to go to original link.
 
+In this script, I use the `delegate()` function to add event listener to `click` event. This method is implemented in jQuery 1.4 and is recommended instead of using `live()` function. Unfortunately jQuery 1.4 is included only since WordPress 3.0, so if you’re using WordPress 2.9.x and ealier, use the `live()` method instead of:
+
+```
 $("a[href^='"+siteUrl+"']:not([href*=/wp-admin/]):not([href*=/wp-login.php]):not([href$=/feed/])").live("click",function(){
 location.hash =this.pathname;
 returnfalse;
 });
-Note that the href attribute of internal links are not modified. This solves the first problem in Chris Coyer’s code.
+```
 
-3.3. Add event listener to search form
+Note that the **href** attribute of internal links are not modified. This solves the first problem in Chris Coyer’s code.
+
+##### 3.3. Add event listener to search form
 
 Adding event listener to search form when it’s submitted is very similar to adding event listener to internal link’s click:
 
+```
 $("#searchform").submit(function(e){
 location.hash ='?s='+ $("#s").val();
 e.preventDefault();
 });
-When search form is submitted, we put the search parameter and search query into url’s hash. Then prevent the default action to not redirect to search result page.
+```
 
-3.4. Load content when hash changed
+When search form is submitted, we put the _search parameter and search query_ into url’s hash. Then prevent the **default action** to not redirect to search result page.
 
-When url’s hash is changed, we will get the new content and put it in the #container section:
+##### 3.4. Load content when hash changed
 
+When url’s hash is changed, we will get the new content and put it in the `#container` section:
+
+```
 $(window).bind('hashchange',function(){
 url = window.location.hash.substring(1);
 if(!url){
@@ -105,21 +113,24 @@ $mainContent.animate({opacity:"0.1"}).html('&lt;p&gt;Please wait...&lt;/&gt;').l
 $mainContent.animate({opacity:"1"});
 });
 });
-First, we get the current hash. If it’s empty, then do nothing. Else, we create the needed url to get content. The url needs to be added #content because we don’t want to get all page content, but only the #content section. The #content section in Thematic is the child element of #container (the only child), so when we get it, we can immediately put it inside #container.
+```
 
-If you use another theme, check the id of the content section with Firebug as I mentioned above and change #content to proper value.
+First, we get the current hash. If it’s empty, then do nothing. Else, we create the needed url to get content. The url needs to be added `#content` because we don’t want to get all page content, but only the `#content` section. The `#content` section in Thematic is the child element of `#container` (the only child), so when we get it, we can immediately put it inside `#container`.
 
-We use the opacity animation to fade out the content, then put a “Please wait…” string to tell users that the page’s being loaded. When the page has been loaded, we just animate the opacity to 1 to show the content.
+If you use another theme, check the id of the content section with your browser as I mentioned above and change `#content` to proper value.
+
+We use the opacity animation to fade out the content, then put a _“Please wait…”_ string to tell users that the page’s being loaded. When the page has been loaded, we just animate the opacity to 1 to show the content.
 
 This code is simple, but it works beautifully. Because we use the hash-change library, the script works well with back/forward buttons. This solved the second problem in Chris Coyer’s code.
 
-3.5. Wait! When page first loads
+##### 3.5. Wait! When page first loads
 
-When the blog first loads, if the location is the home page (for example http://localhost/wp/), then our code works fine. But after some times you navigate through the blog and get a location of a blog post: http://localhost/wp/#/wp/a-paginated-post/, you paste it into a new tab and run. What happens? The browser still loads the homepage, not the specified page we want!
+When the blog first loads, if the location is the home page (for example `http://localhost/wp/`), then our code works fine. But after some times you navigate through the blog and get a location of a blog post: `http://localhost/wp/#/wp/a-paginated-post/`, you paste it into a new tab and run. What happens? The browser still loads the homepage, not the specified page we want!
 
 To solve this problem, just use the following code:
 
-$(window).trigger('hashchange');
+`$(window).trigger('hashchange');`  
+
 This will check the url’s hash. If it’s changed (i.e. different from default value), then the hash-change event is fired, and we get exactly the content we want.
 
 So, our final javascript code is:
