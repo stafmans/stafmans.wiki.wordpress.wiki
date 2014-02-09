@@ -135,6 +135,7 @@ This will check the url’s hash. If it’s changed (i.e. different from default
 
 So, our final javascript code is:
 
+```
 jQuery(document).ready(function($){
 var $mainContent = $("#container"),
 siteUrl ="http://"+ top.location.host.toString(),
@@ -159,8 +160,10 @@ $mainContent.animate({opacity:"1"});
 });
 $(window).trigger('hashchange');
 });
-Save it into ajax.js file inside thematic-child/js folder. Refresh the browser to see how it works.
+```
 
-The script can be changed easily to fit your WordPress theme, and now you already have an AJAXed WordPress theme. I hope this tutorial is useful for you when implement AJAX functionality in your WordPress blog. If you have some questions or suggestions, please leave me a comment.
+Save it into `ajax.js` file inside `thematic-child/js` folder. Refresh the browser to see how it works.
+
+The script can be changed easily to fit your WordPress theme, and now you already have an **AJAXed WordPress theme**. I hope this tutorial is useful for you when implement AJAX functionality in your WordPress blog. If you have some questions or suggestions, please leave me a comment.
 
 
