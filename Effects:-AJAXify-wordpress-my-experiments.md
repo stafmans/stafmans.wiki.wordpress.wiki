@@ -6,5 +6,4 @@ I first got AJAX working with the simple posts in Wordpress TwentyTwelve theme
 
 Ans later also managed to get it working on Woo TheOnePager
 
-> see TheOnePager demo (scroll to blog post section and navigate through posts)
-
+> see [TheOnePager demo](http://staflab.net/woo/onepager/) (scroll to blog post section and navigate through posts)
