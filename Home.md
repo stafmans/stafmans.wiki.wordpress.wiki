@@ -30,7 +30,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Effects: Hover Image Captions]]  
 [[Effects: AJAX content refresh Wordpress]]  
-[[Effects: AJAXify Wordpress theme]]  
+[[Effects: AJAXify wordpress theme]]  
+[[Effects: AJAXify wordpress my experiments]]  
 
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
