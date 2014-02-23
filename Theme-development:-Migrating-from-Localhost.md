@@ -35,7 +35,7 @@ Careful that you start with the most specific query, otherwise the next queries 
 3. replace (this one I have to check still, cause i do it manually with phpMyAdmin or Sequel Pro)
 
 I give a real example:
-1. `localhost/staflab.wp` becomes `staflab.net/wp`
-2. `localhost` becomes `staflab.net`
-3. `staflab.wp` becomes `wp`
+1. `localhost/staflab.wp` becomes `staflab.net/wp`  
+2. `localhost` becomes `staflab.net`  
+3. `staflab.wp` becomes `wp`  
 
