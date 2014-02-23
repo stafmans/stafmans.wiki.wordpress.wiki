@@ -16,6 +16,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Theme development: Minimal Structure]]  
 [[Theme development: Structure]]  
 [[Theme development: Migrating to Wordpress]]  
+[[Theme development: Migrating from Localhost]]  
 [[Theme development: Widgetizing a theme]]  
 
 [[Making Plugins: basics]]  
