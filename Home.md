@@ -33,6 +33,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Effects: AJAX content refresh Wordpress]]  
 [[Effects: AJAXify wordpress theme]]  
 [[Effects: AJAXify wordpress my experiments]]  
+[[Effects: Localscroll]]
 
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
