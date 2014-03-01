@@ -50,7 +50,7 @@ Prefixing the hash symbol to a selector allows us to target by `id`. This is eas
 
 `id` selectors are rigid and don't allow for reuse. If possible, first try to use a tag name, one of the new HTML5 elements, or even a pseudo-class.  
 
-### Compatibility
+#### Compatibility
    * IE6+
    * Firefox
    * Chrome
@@ -67,7 +67,7 @@ Prefixing the hash symbol to a selector allows us to target by `id`. This is eas
 
 This is a `class` selector. The difference between `id`s and `class`es is that, with the latter, you can target multiple elements. Use `class`es when you want your styling to apply to a group of elements. Alternatively, use `id`s to find a needle-in-a-haystack, and style only that specific element.
 
-### Compatibility
+#### Compatibility
    * IE6+
    * Firefox
    * Chrome
@@ -86,7 +86,7 @@ The next most comment selector is the `descendant` selector. When you need to be
 
 > **Pro-tip** - If your selector looks like `X Y Z A B.error`, you're doing it wrong. Always ask yourself if it's absolutely necessary to apply all of that weight.
 
-### Compatibility
+#### Compatibility
    * IE6+
    * Firefox
    * Chrome
@@ -102,7 +102,7 @@ ul { margin-left: 0; }
 
 What if you want to target all elements on a page, according to their `type`, rather than an `id` or `class`name? Keep it simple, and use a type selector. If you need to target all unordered lists, use `ul {}`.
 
-### Compatibility
+#### Compatibility
    * IE6+
    * Firefox
    * Chrome
