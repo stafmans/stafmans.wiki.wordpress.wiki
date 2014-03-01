@@ -37,76 +37,72 @@ This will target every single element that is a child of the `#container div`. A
 
 ## 2. #X
 
-
-1
-2
-3
-4
-
+```
 #container {
    width: 960px;
    margin: auto;
 }
-Prefixing the hash symbol to a selector allows us to target by id. This is easily the most common usage, however be cautious when using id selectors.
-Ask yourself: do I absolutely need to apply an id to this element in order to target it?
-id selectors are rigid and don't allow for reuse. If possible, first try to use a tag name, one of the new HTML5 elements, or even a pseudo-class.
-View DemoCompatibility
+```
 
+Prefixing the hash symbol to a selector allows us to target by `id`. This is easily the most common usage, however be cautious when using `id` selectors.  
+
+> Ask yourself: do I absolutely need to apply an id to this element in order to target it?  
+
+`id` selectors are rigid and don't allow for reuse. If possible, first try to use a tag name, one of the new HTML5 elements, or even a pseudo-class.  
+
+### Compatibility
    * IE6+
    * Firefox
    * Chrome
    * Safari
    * Opera
 
-3. .X
+## 3. .X
 
-
-1
-2
-3
-
+```
 .error {
   color: red;
 }
-This is a class selector. The difference between ids and classes is that, with the latter, you can target multiple elements. Use classes when you want your styling to apply to a group of elements. Alternatively, use ids to find a needle-in-a-haystack, and style only that specific element.
-View DemoCompatibility
+```
 
+This is a `class` selector. The difference between `id`s and `class`es is that, with the latter, you can target multiple elements. Use `class`es when you want your styling to apply to a group of elements. Alternatively, use `id`s to find a needle-in-a-haystack, and style only that specific element.
+
+### Compatibility
    * IE6+
    * Firefox
    * Chrome
    * Safari
    * Opera
 
-4. X Y
+## 4. X Y
 
-
-1
-2
-3
-
+```
 li a {
   text-decoration: none;
 }
-The next most comment selector is the descendant selector. When you need to be more specific with your selectors, you use these. For example, what if, rather than targeting all anchor tags, you only need to target the anchors which are within an unordered list? This is specifically when you'd use a descendant selector.
-Pro-tip - If your selector looks like X Y Z A B.error, you're doing it wrong. Always ask yourself if it's absolutely necessary to apply all of that weight.View DemoCompatibility
+```
 
+The next most comment selector is the `descendant` selector. When you need to be more specific with your selectors, you use these. For example, what if, rather than targeting all anchor tags, you only need to target the anchors which are within an unordered list? This is specifically when you'd use a descendant selector.
+
+> **Pro-tip** - If your selector looks like `X Y Z A B.error`, you're doing it wrong. Always ask yourself if it's absolutely necessary to apply all of that weight.
+
+### Compatibility
    * IE6+
    * Firefox
    * Chrome
    * Safari
    * Opera
 
-5. X
+## 5. X
 
-
-1
-2
-
+```
 a { color: red; }
 ul { margin-left: 0; }
-What if you want to target all elements on a page, according to their type, rather than an id or classname? Keep it simple, and use a type selector. If you need to target all unordered lists, use ul {}.
-View DemoCompatibility
+```
 
+What if you want to target all elements on a page, according to their `type`, rather than an `id` or `class`name? Keep it simple, and use a type selector. If you need to target all unordered lists, use `ul {}`.
+
+### Compatibility
    * IE6+
    * Firefox
    * Chrome
