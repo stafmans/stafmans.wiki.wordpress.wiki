@@ -17,7 +17,7 @@ So you learned the base `id`, `class`, and `descendant` selectors - and then cal
 ```
 
 Let's knock the obvious ones out, for the beginners, before we move onto the more advanced selectors.
-The star symbol will target every single element on the page. Many developers will use this trick to zero out the `margins` and `padding`. While this is certainly fine for quick tests, I'd advise you to never use this in production code. It adds too much _weight_ on the browser, and is unnecessary.
+The star symbol will target every single element on the page. Many developers will use this trick to zero out the `margins` and `padding`. While this is certainly fine for quick tests, I'd advise you to never use this in production code. It adds too much _weight_ on the browser, and is unnecessary.  
 The `*` can also be used with child selectors.
 
 ```
