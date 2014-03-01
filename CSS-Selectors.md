@@ -5,20 +5,17 @@ _By Jeffrey Way,9 Jun 2011_
 
 
 Twice a month, we revisit some of our readers’ favorite posts from throughout the history of Nettuts+. This tutorial was first published in November, 2010.
-So you learned the base id, class, and descendant selectors - and then called it a day? If so, you're missing out on an enormous level of flexibility. While many of the selectors mentioned in this article are part of the CSS3 spec, and are, consequently, only available in modern browsers, you owe it to yourself to commit these to memory.
+So you learned the base `id`, `class`, and `descendant` selectors - and then called it a day? If so, you're missing out on an enormous level of flexibility. While many of the selectors mentioned in this article are part of the CSS3 spec, and are, consequently, only available in modern browsers, you owe it to yourself to commit these to memory.
 
-1. *
+## 1. *
 
-
-1
-2
-3
-4
-
+```
 * {
  margin: 0;
  padding: 0;
 }
+```
+
 Let's knock the obvious ones out, for the beginners, before we move onto the more advanced selectors.
 The star symbol will target every single element on the page. Many developers will use this trick to zero out the margins and padding. While this is certainly fine for quick tests, I'd advise you to never use this in production code. It adds too much weight on the browser, and is unnecessary.
 The * can also be used with child selectors.
