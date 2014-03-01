@@ -28,7 +28,7 @@ The `*` can also be used with child selectors.
 
 This will target every single element that is a child of the `#container div`. Again, try not to use this technique very much, if ever.  
 
-### Compatibility
+#### Compatibility
    * IE6+
    * Firefox
    * Chrome
