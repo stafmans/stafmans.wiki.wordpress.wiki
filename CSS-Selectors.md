@@ -46,7 +46,7 @@ This will target every single element that is a child of the `#container div`. A
 
 Prefixing the hash symbol to a selector allows us to target by `id`. This is easily the most common usage, however be cautious when using `id` selectors.  
 
-> Ask yourself: do I absolutely need to apply an id to this element in order to target it?  
+> Ask yourself: do I absolutely need to apply an `id` to this element in order to target it?  
 
 `id` selectors are rigid and don't allow for reuse. If possible, first try to use a tag name, one of the new HTML5 elements, or even a pseudo-class.  
 
