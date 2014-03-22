@@ -6,3 +6,5 @@ character | code
 
 ###icons
 
+According CSS files accompanied with the fontfiles.
+
