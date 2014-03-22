@@ -4,6 +4,8 @@ character | code
 ---|-----------------
 &#38; | \&#38;
 
+Link naar [character-code.com](http://character-code.com)
+
 ###icons
 
 According CSS files accompanied with the fontfiles.
