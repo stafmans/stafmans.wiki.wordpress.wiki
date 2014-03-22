@@ -8,6 +8,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[CSS Selectors]]  
 [[Regex]]
+[[HTML character codes]]
 
 [[Using Custom Styles]]  
 [[Using Custom Functions]]  
