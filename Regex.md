@@ -8,7 +8,7 @@ expression | meaning
 .  | almost everything, 1 character  
 ^  | start of string  
 $  | end of string  
-\|  | or  
+&#124; | or  
 ?  | with or without for the last character  
 \*  | zero or more times  
 
@@ -17,4 +17,3 @@ $  | end of string
 expression | meaning
 ------------ | -------------
 ^.* | selects all files before the .dot  
-
