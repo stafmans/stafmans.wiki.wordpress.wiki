@@ -8,7 +8,7 @@
 $ = end of string  
 | = or  
 ? = with or without for the last character  
-* = zero or more times  
+\* = zero or more times  
 
 ###Examples
 
