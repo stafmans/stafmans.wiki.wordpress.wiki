@@ -8,7 +8,7 @@ expression | meaning
 .  | almost everything, 1 character  
 ^  | start of string  
 $  | end of string  
-|  | or  
+\|  | or  
 ?  | with or without for the last character  
 \*  | zero or more times  
 
