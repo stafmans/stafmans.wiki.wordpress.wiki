@@ -7,6 +7,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 ## Basic Subjects
 
 [[CSS Selectors]]
+[[Regex]]
 
 [[Using Custom Styles]]  
 [[Using Custom Functions]]  
