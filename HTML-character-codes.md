@@ -10,3 +10,4 @@ Link naar [character-code.com](http://character-code.com)
 
 According CSS files accompanied with the fontfiles.
 
+Link naar [icomoon.com](http://icomoon.com)
