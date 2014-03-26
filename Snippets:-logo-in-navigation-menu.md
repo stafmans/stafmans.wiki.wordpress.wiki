@@ -26,4 +26,6 @@ margin-right: 20px;
 You'd also want some Media Queries which will vary per theme.
 
 Here's the result on Twenty Twelve:  
-![as in twenty twelve](https://googledrive.com/host/0BwqynCGQP4WMWE9WOTk2MlZRVGM/cjW4M.png)
+![as in twenty twelve](https://googledrive.com/host/0BwqynCGQP4WMWE9WOTk2MlZRVGM/cjW4M.png)  
+
+![](https://app.box.com/s/f3vzqhp6mazj44u8xlmq)
