@@ -27,4 +27,4 @@ You'd also want some Media Queries which will vary per theme.
 
 Here's the result on Twenty Twelve:
 
-[https://app.box.com/s/f3vzqhp6mazj44u8xlmq](example in twenty twelve)
+[<iframe src="https://app.box.com/embed_widget/f668o4egbhsq/s/f3vzqhp6mazj44u8xlmq?view=list&sort=name&direction=ASC&theme=blue" width="500" height="400" frameborder="0" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>](example in twenty twelve)
