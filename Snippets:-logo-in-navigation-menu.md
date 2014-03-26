@@ -16,7 +16,7 @@ function wpsites_add_logo_nav_menu( $menu, stdClass $args ){
     return $menu;
 }
 
-Sample CSS for your child themes style.css file:
+Sample CSS for your child themes style.css file: 
 ```css
 .nav-logo {
 float: left;
@@ -25,5 +25,5 @@ margin-right: 20px;
 ```
 You'd also want some Media Queries which will vary per theme.
 
-Here's the result on Twenty Twelve:
+Here's the result on Twenty Twelve:  
 ![as in twenty twelve](https://googledrive.com/host/0BwqynCGQP4WMWE9WOTk2MlZRVGM/cjW4M.png)
