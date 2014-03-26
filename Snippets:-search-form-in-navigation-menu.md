@@ -11,8 +11,7 @@ function add_search_box( $items, $args ) {
 ```
 Method 2: [http://www.wprecipes.com/how-to-automatically-add-a-search-field-to-your-navigation-menu](http://www.wprecipes.com/how-to-automatically-add-a-search-field-to-your-navigation-menu)  
 Then I geuss this woul be an improved version of the on listed here as 'method 1'.  
-```
-// Search form in primary navigation menu
+```php
 // Methode 2 - met get_search_form() en ob (=php output buffer) functies
 // om de outputn van get_search_form() te kanaliseren.
 add_filter('wp_nav_menu_items','add_search_box', 10, 2);
@@ -29,9 +28,9 @@ function add_search_box($items, $args ) {
 }
 ```
 source method 3: [http://www.paulund.co.uk/add-search-form-to-a-wordpress-menu](http://www.paulund.co.uk/add-search-form-to-a-wordpress-menu)
-```
+```php
 // Search form in primary navigation menu
-// Methode 2 met volledig form in <li></li>
+// Methode 3 met volledig form in <li></li>
 add_filter('wp_nav_menu_items', 'add_search_form', 10, 2);
 
  function add_search_form($items, $args) {
