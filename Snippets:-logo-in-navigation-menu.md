@@ -15,7 +15,7 @@ function wpsites_add_logo_nav_menu( $menu, stdClass $args ){
 
     return $menu;
 }
-
+```
 Sample CSS for your child themes style.css file: 
 ```css
 .nav-logo {
