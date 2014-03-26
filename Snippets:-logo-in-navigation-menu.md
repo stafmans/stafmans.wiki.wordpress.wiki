@@ -28,4 +28,4 @@ You'd also want some Media Queries which will vary per theme.
 Here's the result on Twenty Twelve:  
 ![as in twenty twelve](https://googledrive.com/host/0BwqynCGQP4WMWE9WOTk2MlZRVGM/cjW4M.png)  
 
-![link](https://app.box.com/s/f3vzqhp6mazj44u8xlmq)
+![link](https://www.dropbox.com/s/dk0m253fxjh3dhb/cjW4M.png)
