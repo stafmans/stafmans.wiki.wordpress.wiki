@@ -42,4 +42,4 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
 [[Snippets: search form in navigation menu]]  
-
+[[Snippets: logo in navigation menu]]  
