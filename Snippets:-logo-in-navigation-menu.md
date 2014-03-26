@@ -1,32 +1,30 @@
 **Question:** How to add logo in navigation bar before menu items?
 
-http://i.stack.imgur.com/RW3iH.png
-![](http://i.stack.imgur.com/RW3iH.png)
-	
-Tested on a Twenty Thirteen & Twenty Twelve child theme.
+**Answer:** Try this from your child themes functions.php file.  
 
-enter image description here
-
-**Answer:** Try this from your child themes functions.php file.
-You can add the image using various methods. Tested on a Twenty Thirteen & Twenty Twelve child theme.add_filter( 'wp_nav_menu_items', 'wpsites_add_logo_nav_menu', 10, 2 );
+You can add the image using various methods. Tested on a Twenty Thirteen & Twenty Twelve child  
+```php
+theme.add_filter( 'wp_nav_menu_items', 'wpsites_add_logo_nav_menu', 10, 2 );
 
 function wpsites_add_logo_nav_menu( $menu, stdClass $args ){
 
     if ( 'primary' != $args->theme_location )
         return $menu;
 
-
     $menu .= sprintf( '<span class="nav-logo">%s</span>', __( '<a href="http://www.example.dev/wp-content/uploads/2013/12/zapier.jpg"><img src="http://www.example.dev/wp-content/uploads/2013/12/zapier.jpg" alt="zapier" width="86" height="42" class="alignnone size-full wp-image-37427" /></a>' ) );
 
     return $menu;
-
 }
-Sample CSS for your child themes style.css file:
 
+Sample CSS for your child themes style.css file:
+```css
 .nav-logo {
 float: left;
 margin-right: 20px;
 }
+```
 You'd also want some Media Queries which will vary per theme.
 
 Here's the result on Twenty Twelve:
+
+[https://app.box.com/s/f3vzqhp6mazj44u8xlmq](example in twenty twelve)
