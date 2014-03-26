@@ -27,4 +27,4 @@ You'd also want some Media Queries which will vary per theme.
 
 Here's the result on Twenty Twelve:
 
-[https://drive.google.com/file/d/0BwqynCGQP4WMZUVIclRsanBackU/edit?usp=sharing](example in twenty twelve)
+[https://googledrive.com/host/0BwqynCGQP4WMWE9WO](example in twenty twelve)
