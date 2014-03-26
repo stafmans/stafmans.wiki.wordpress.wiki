@@ -38,4 +38,42 @@ add_filter('wp_nav_menu_items', 'add_search_form', 10, 2);
           $items .= '<li class="search"><form role="search" method="get" id="searchform" action="'.home_url( '/' ).'"><input type="text" value="search" name="s" id="s" /><input type="submit" id="searchsubmit" value="'. __('Search') .'" /></form></li>';
      return $items;
 }
+```  
+
+###extra info on the $args argument
+
+####Customizing Only a Specific Menu using the “wp_nav_menu_items” Hook?  
+
+Thanks to some help on here, I've managed to add a custom search box to my main menu... by adding this to my theme's functions.php
+```php
+add_filter('wp_nav_menu_items','search_box_function');
+  function search_box_function ($nav){
+  return $nav."<li class='menu-header-search'><form action='http://example.com/' id='searchform' method='get'><input type='text' name='s' id='s' placeholder='Search'></form></li>";
+}
+```
+
+**Question:** However, I've now added another menu to put in the footer, but the search box gets added to this one too. How would I add the search box to the primary menu only?
+
+My code for registering the menus is:
+```php
+register_nav_menus( array(
+  'primary' => __( 'Primary Navigation', 'twentyten' ),
+  'secondary'=>__('Secondary Menu', 'twentyten' ),
+
+ ) );
+```
+..and the code to display the secondary menu is:
+```php
+wp_nav_menu( array( 'container_class' => 'menu-header', 'theme_location' => 'secondary' ) );  
+```
+
+**Answer:** To only add the custom search box to the main menu you could pass the second parameter provided by the wp_nav_menu_items filter and check if the theme_location is the primary location
+```php
+add_filter('wp_nav_menu_items','search_box_function', 10, 2);
+function search_box_function( $nav, $args ) {
+    if( $args->theme_location == 'primary' )
+        return $nav."<li class='menu-header-search'><form action='http://example.com/' id='searchform' method='get'><input type='text' name='s' id='s' placeholder='Search'></form></li>";
+
+    return $nav;
+}
 ```
