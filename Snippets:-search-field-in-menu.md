@@ -1,7 +1,7 @@
 Method 1: [http://bavotasan.com/2011/adding-a-search-bar-to-the-nav-menu-in-wordpress/]
 (http://bavotasan.com/2011/adding-a-search-bar-to-the-nav-menu-in-wordpress/)  
 I guess this is the original shown on WPrecipes.  
-```
+```php
 // Method 1
 add_filter( 'wp_nav_menu_items','add_search_box', 10, 2 );
 function add_search_box( $items, $args ) {
