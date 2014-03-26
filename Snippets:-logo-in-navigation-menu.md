@@ -1,7 +1,7 @@
 **Question:** How to add logo in navigation bar before menu items?
 
 http://i.stack.imgur.com/RW3iH.png
-
+![](http://i.stack.imgur.com/RW3iH.png)
 	
 Tested on a Twenty Thirteen & Twenty Twelve child theme.
 
