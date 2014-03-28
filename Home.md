@@ -6,16 +6,16 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ##1. General Subjects
 
-[[CSS Selectors]]  
-[[Regex]]  
-[[HTML character codes]]
+[[1.1 CSS Selectors]]  
+[[1.2 Regex]]  
+[[1.3 HTML character codes]]
 
-[[Using Custom Styles]]  
-[[Using Custom Functions]]  
-[[Enqueueing Stuff]]  
-[[Using jQuery and javascripts]]  
-[[Using jQuery in Wordpress: deal with noConflict mode]]  
-[[jQuery.noConflict() conversion examples]]
+[[1.4 Using Custom Styles]]  
+[[1.5 Using Custom Functions]]  
+[[1.6 Enqueueing Stuff]]  
+[[1.7 Using jQuery and javascripts]]  
+[[1.8 Using jQuery in Wordpress: deal with noConflict mode]]  
+[[1.9 jQuery.noConflict() conversion examples]]
 
 ##2. Theme Development
 
