@@ -25,8 +25,19 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Theme development: Migrating from Localhost]]  
 [[Theme development: Widgetizing a theme]]  
 
+## Plugins and Widgets
+
 [[Making Plugins: basics]]  
-[[Making Widgets: basics]]  
+[[Making Widgets: basics]]
+
+## Creating and Implementing Scripts
+[[Plugins: Hoveralls in wordpress]]   
+
+[[Effects: Hover Image Captions]]  
+[[Effects: AJAX content refresh Wordpress]]  
+[[Effects: AJAXify wordpress theme]]  
+[[Effects: AJAXify wordpress my experiments]]  
+[[Effects: Localscroll]]
 
 ## Custom Typography
 
@@ -35,19 +46,11 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Type: Google Fonts]]  
 [[Type: Cufon Fonts]]  
 
-[[Plugins: Hoveralls in wordpress]]  
-
-[[Effects: Hover Image Captions]]  
-[[Effects: AJAX content refresh Wordpress]]  
-[[Effects: AJAXify wordpress theme]]  
-[[Effects: AJAXify wordpress my experiments]]  
-[[Effects: Localscroll]]
-
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
 
 ## Customise Menu
 
-[[Adding items to menu]]
+[[Adding items to menu]]  
 [[Search form in navigation menu]]  
 [[Logo in navigation menu]]  
