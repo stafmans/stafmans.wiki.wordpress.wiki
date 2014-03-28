@@ -18,7 +18,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ##2. Theme Development
 
-[[Theme development: Minimal Structure]]  
+[[2.1 Minimal Structure]]  
 [[Theme development: Structure]]  
 [[Theme development: Migrating to Wordpress]]  
 [[Theme development: Migrating from Localhost]]  
