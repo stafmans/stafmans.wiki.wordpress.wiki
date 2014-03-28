@@ -24,7 +24,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Theme development: Migrating from Localhost]]  
 [[Theme development: Widgetizing a theme]]  
 
-##2a. Theme and Theme Independent Customizing
+##2a. Theme (In)dependent Customizing
 
 [[2a.1 Creating a custom functions plugin for end users]]
 
