@@ -4,7 +4,7 @@ Frankly, I'm just learning to code, so don't expect any cleverness here. Coming 
 
 Now I like to search and learn from what I would consider "best practices" or at least wise lessons from experienced developers. My goal is to build my own Wordpress Theme and for this I'm collecting 'knowledge'. This Wiki I use to collect all kinds of usefull information for myself and my learning project, and to structure it so I can re-use myself.
 
-## Basic Subjects
+## General Subjects
 
 [[CSS Selectors]]  
 [[Regex]]  
@@ -17,6 +17,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Using jQuery in Wordpress: deal with noConflict mode]]  
 [[jQuery.noConflict() conversion examples]]
 
+## Theme Development
+
 [[Theme development: Minimal Structure]]  
 [[Theme development: Structure]]  
 [[Theme development: Migrating to Wordpress]]  
@@ -25,6 +27,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Making Plugins: basics]]  
 [[Making Widgets: basics]]  
+
+## Custom Typography
 
 [[Type: Font-Face]]  
 [[Type: Icon Fonts with Font-Face]]  
@@ -41,5 +45,9 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
-[[Snippets: search form in navigation menu]]  
-[[Snippets: logo in navigation menu]]  
+
+## Customise Menu
+
+[[Adding items to menu]]
+[[Search form in navigation menu]]  
+[[Logo in navigation menu]]  
