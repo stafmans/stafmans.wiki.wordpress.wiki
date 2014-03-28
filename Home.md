@@ -4,7 +4,7 @@ Frankly, I'm just learning to code, so don't expect any cleverness here. Coming 
 
 Now I like to search and learn from what I would consider "best practices" or at least wise lessons from experienced developers. My goal is to build my own Wordpress Theme and for this I'm collecting 'knowledge'. This Wiki I use to collect all kinds of usefull information for myself and my learning project, and to structure it so I can re-use myself.
 
-## General Subjects
+##1. General Subjects
 
 [[CSS Selectors]]  
 [[Regex]]  
@@ -17,7 +17,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Using jQuery in Wordpress: deal with noConflict mode]]  
 [[jQuery.noConflict() conversion examples]]
 
-## Theme Development
+##2. Theme Development
 
 [[Theme development: Minimal Structure]]  
 [[Theme development: Structure]]  
@@ -25,12 +25,12 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Theme development: Migrating from Localhost]]  
 [[Theme development: Widgetizing a theme]]  
 
-## Plugins and Widgets
+##3. Plugins and Widgets
 
 [[Making Plugins: basics]]  
 [[Making Widgets: basics]]
 
-## Creating and Implementing Scripts
+##4. Creating and Implementing Scripts
 [[Plugins: Hoveralls in wordpress]]   
 
 [[Effects: Hover Image Captions]]  
@@ -39,7 +39,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Effects: AJAXify wordpress my experiments]]  
 [[Effects: Localscroll]]
 
-## Custom Typography
+##5. Custom Typography
 
 [[Type: Font-Face]]  
 [[Type: Icon Fonts with Font-Face]]  
@@ -49,7 +49,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[Snippets: auto update copyright year]]  
 [[Snippets: scroll to div on page reload]]  
 
-## Customise Menu
+##6. Customise Menu
 
 [[Adding items to menu]]  
 [[Search form in navigation menu]]  
