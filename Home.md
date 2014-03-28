@@ -51,6 +51,6 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ##6. Customise Menu
 
-[[Adding items to menu]]  
-[[Search form in navigation menu]]  
-[[Logo in navigation menu]]  
+[[6.1 Adding items to menu]]  
+[[6.2 Search form in navigation menu]]  
+[[6.3 Logo in navigation menu]]  
