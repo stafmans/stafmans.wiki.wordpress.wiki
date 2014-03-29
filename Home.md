@@ -14,7 +14,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[1.6 Enqueueing Stuff]]  
 [[1.7 Using jQuery and javascripts]]  
 [[1.8 Using jQuery in Wordpress: deal with noConflict mode]]  
-[[1.9 jQuery.noConflict() conversion examples]]
+[[1.9 jQuery.noConflict() conversion examples]]  
+[[1.10 Use sprintf() in Wordpress]]
 
 ##2 Theme Development
 
