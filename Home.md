@@ -4,7 +4,7 @@ Frankly, I'm just learning to code, so don't expect any cleverness here. Coming 
 
 Now I like to search and learn from what I would consider "best practices" or at least wise lessons from experienced developers. My goal is to build my own Wordpress Theme and for this I'm collecting 'knowledge'. This Wiki I use to collect all kinds of usefull information for myself and my learning project, and to structure it so I can find it back when I need it.
 
-##1. General Subjects
+##1 General Subjects
 
 [[1.1 CSS Selectors]]  
 [[1.2 Regex]]  
@@ -16,44 +16,44 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[1.8 Using jQuery in Wordpress: deal with noConflict mode]]  
 [[1.9 jQuery.noConflict() conversion examples]]
 
-##2. Theme Development
+##2 Theme Development
 
 [[2.1 Minimal Structure]]  
 [[2.2 Structure]]  
-[[Theme development: Migrating to Wordpress]]  
-[[Theme development: Migrating from Localhost]]  
-[[Theme development: Widgetizing a theme]]  
+[[2.3 Migrating to Wordpress]]  
+[[2.4 Migrating from Localhost]]  
+[[2.5 Widgetizing a theme]]  
 
-##2a. Theme (In)dependent Customizing
+##3 Theme Independent Customizing
 
-[[2a.1 Creating a custom functions plugin for end users]]
+[[3.1 Creating a custom functions plugin for end users]]
 
-##3. Plugins and Widgets
+##4 Snippets
+[[4.1 auto update copyright year]]  
+[[4.2 scroll to div on page reload]]  
 
-[[Making Plugins: basics]]  
-[[Making Widgets: basics]]
+##5 Plugins and Widgets
 
-##4. Creating and Implementing Scripts
-[[Plugins: Hoveralls in wordpress]]   
+[[5.1 Making Plugins: basics]]  
+[[5.2 Making Widgets: basics]]
 
-[[Effects: Hover Image Captions]]  
-[[Effects: AJAX content refresh Wordpress]]  
-[[Effects: AJAXify wordpress theme]]  
-[[Effects: AJAXify wordpress my experiments]]  
-[[Effects: Localscroll]]
+##6 Creating and Implementing Scripts
+[[6.1 Hoveralls jquery plugin in wordpress]]   
+[[6.2 Hover Image Captions]]  
+[[6.3 AJAX content refresh Wordpress]]  
+[[6.4 AJAXify wordpress theme]]  
+[[6.5 AJAXify wordpress my experiments]]  
+[[6.6 Localscroll]]
 
-##5. Custom Typography
+##7. Customise Typography
 
-[[Type: Font-Face]]  
-[[Type: Icon Fonts with Font-Face]]  
-[[Type: Google Fonts]]  
-[[Type: Cufon Fonts]]  
+[[7.1 Font-Face]]  
+[[7.2 Icon Fonts with Font-Face]]  
+[[7.3 Google Fonts]]  
+[[7.4 Cufon Fonts]]  
 
-[[Snippets: auto update copyright year]]  
-[[Snippets: scroll to div on page reload]]  
+##8. Customise Menu
 
-##6. Customise Menu
-
-[[6.1 Add Menu Items Before and After wp_nav_menu]]  
-[[6.2 Search form in navigation menu]]  
-[[6.3 Logo in navigation menu]]  
+[[8.1 Add Menu Items Before and After wp_nav_menu]]  
+[[8.2 Search form in navigation menu]]  
+[[8.3 Logo in navigation menu]]  
