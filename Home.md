@@ -58,3 +58,5 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.1 Add Menu Items Before and After wp_nav_menu]]  
 [[8.2 Search form in navigation menu]]  
 [[8.3 Logo in navigation menu]]  
+[[8.4 Home and other Items in WP Nav Menu using filters]]  
+
