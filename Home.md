@@ -28,7 +28,11 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##3 Theme Independent Customizing
 
 [[3.1 Creating a custom functions plugin for end users]]  
-[[3.2 Guide to WP Hooks and Functions]]
+[[3.2 Guide to WP Hooks and Functions]]  
+
+##3.a Theme Customizing  
+
+[[3.a.1 Genesis 'grandchild' Themes]]  
 
 ##4 Snippets
 [[4.1 auto update copyright year]]  
