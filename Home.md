@@ -29,6 +29,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[3.1 Creating a custom functions plugin for end users]]  
 [[3.2 Guide to WP Hooks and Functions]]  
+[[3.3 Remove 'private:' from posttitles]]  
 
 ##3.a Theme Customizing  
 
@@ -67,6 +68,5 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.5 Menu Snippets]]  
 [[8.6 Customizing WP Menus]]  
 [[8.7 Change Mobile Menu of TwentyTwelve]]  
-
 
 
