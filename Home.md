@@ -79,5 +79,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 [[9.1 Disable wpautop()]]  
 
+##10. Customize Wordpress Admin Backend  
+
+[[10.1 Control the use of TinyMCE **visual** or **HTML** editor]]  
 
 
