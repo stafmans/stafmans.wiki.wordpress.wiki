@@ -44,7 +44,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##5 Plugins and Widgets
 
 [[5.1 Making Plugins: basics]]  
-[[5.2 Making Widgets: basics]]
+[[5.2 Making Widgets: basics]]  
+[[5.3 Load theme specific widgets]]  
 
 ##6 Creating and Implementing Scripts
 [[6.1 Hoveralls jquery plugin in wordpress]]   
