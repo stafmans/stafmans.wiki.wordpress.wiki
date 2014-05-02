@@ -15,7 +15,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[1.7 Using jQuery and javascripts]]  
 [[1.8 Using jQuery in Wordpress: deal with noConflict mode]]  
 [[1.9 jQuery.noConflict() conversion examples]]  
-[[1.10 Use sprintf() in Wordpress]]
+[[1.10 Use sprintf() in Wordpress]]  
+[[1.11 Using Post Formats and Post Types]]
 
 ##2 Theme Development
 
@@ -34,6 +35,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##3.a Theme Customizing  
 
 [[3.a.1 Genesis 'grandchild' Themes]]  
+[[3.a.2 Post formats]]
 
 ##4 Snippets
 [[4.1 auto update copyright year]]  
