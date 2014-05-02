@@ -4,7 +4,7 @@ Frankly, I'm just learning to code, so don't expect any cleverness here. Coming 
 
 Now I like to search and learn from what I would consider "best practices" or at least wise lessons from experienced developers. My goal is to build my own Wordpress Theme and for this I'm gathering 'knowledge'. This Wiki I use to collect all kinds of usefull information for myself and my learning project, and to structure it so I can find it when I need it.
 
-##1 General Subjects
+##1 General Stuff
 
 [[1.1 CSS Selectors]]  
 [[1.2 Regex]]  
