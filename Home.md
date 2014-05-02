@@ -40,6 +40,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##4 Snippets
 [[4.1 auto update copyright year]]  
 [[4.2 scroll to div on page reload]]  
+[[4.3 customize Tag-Cloud layout]]  
 
 ##5 Plugins and Widgets
 
