@@ -71,4 +71,9 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.6 Customizing WP Menus]]  
 [[8.7 Change Mobile Menu of TwentyTwelve]]  
 
+##9. Customize Posts and Pages  
+
+[[9.1 Disable `wpautop()`]]  
+
+
 
