@@ -73,7 +73,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ##9. Customize Posts and Pages  
 
-[[9.1 Disable `wpautop()`]]  
+[[9.1 Disable wpautop()]]  
 
 
 
