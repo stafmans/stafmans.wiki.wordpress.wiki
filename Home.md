@@ -74,6 +74,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.5 Menu Snippets]]  
 [[8.6 Customizing WP Menus]]  
 [[8.7 Change Mobile Menu of TwentyTwelve]]  
+[[8.8 Toggle the search field with CSS]]  
 
 ##9. Customize Posts and Pages  
 
