@@ -16,7 +16,11 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[1.8 Using jQuery in Wordpress: deal with noConflict mode]]  
 [[1.9 jQuery.noConflict() conversion examples]]  
 [[1.10 Use sprintf() in Wordpress]]  
-[[1.11 Using Post Formats and Post Types]]
+[[1.11 Using Post Formats and Post Types]]  
+
+##1.a General Wordpress Stuff  
+
+[[1.a.1 Update Wordpress automatically without FTP]]
 
 ##2 Theme Development
 
