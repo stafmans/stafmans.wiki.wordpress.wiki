@@ -79,7 +79,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.6 Customizing WP Menus]]  
 [[8.7 Change Mobile Menu of TwentyTwelve]]  
 [[8.8 Toggle the search field with CSS]]  
-[[8.9 Menu Images, Icons and Descriptions]]  
+[[8.9 Menu Icons with Icon Image Files]]  
 [[8.10 Menu Icons with Icon Font]]  
 [[8.11 Menu Item Descriptions]]  
 [[8.12 Add menu locations]]  
