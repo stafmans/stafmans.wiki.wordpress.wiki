@@ -39,7 +39,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##3.a Theme Customizing  
 
 [[3.a.1 Genesis 'grandchild' Themes]]  
-[[3.a.2 Post formats]]
+[[3.a.2 Post formats]]  
+[[3.a.3 Favicons]]
 
 ##4 Snippets
 [[4.1 auto update copyright year]]  
