@@ -39,6 +39,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##3.a Theme Customizing  
 
 [[3.a.1 Genesis 'grandchild' Themes]]  
+[[3.a.1.1 Genesis (child)theme customization methods]]  
 [[3.a.2 Post formats]]  
 [[3.a.3 Favicons]]
 
