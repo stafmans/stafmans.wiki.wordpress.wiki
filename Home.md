@@ -17,6 +17,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[1.9 jQuery.noConflict() conversion examples]]  
 [[1.10 Use sprintf() in Wordpress]]  
 [[1.11 Using Post Formats and Post Types]]  
+[[1.12 Start Class-names with digits]]
 
 ##1.a General Wordpress Stuff  
 
