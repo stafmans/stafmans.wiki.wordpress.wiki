@@ -79,7 +79,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[8.2 Search form in navigation menu]]  
 [[8.3 Logo in navigation menu]]  
 [[8.4 Home and other Items in WP Nav Menu using filters]]  
-[[8.4a Login/Logout link in menu]]
+[[8.4a Login/Logout link in menu]]  
 [[8.5 Menu Snippets]]  
 [[8.6 Customizing WP Menus]]  
 [[8.7 Change Mobile Menu of TwentyTwelve]]  
