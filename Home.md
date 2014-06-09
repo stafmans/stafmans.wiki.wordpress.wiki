@@ -96,9 +96,9 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ###9.a Custom Post Types
 
-[[9.a.1 Make Custom Post Type]]
-[[9.a.2 Make Templates to show CPT]]
-[[9.a.3 Categories and Taxonomy]]
+[[9.a.1 Make Custom Post Type]]  
+[[9.a.2 Make Templates to show CPT]]  
+[[9.a.3 Categories and Taxonomy]]  
 
 ##10. Customize Wordpress Admin Backend  
 
