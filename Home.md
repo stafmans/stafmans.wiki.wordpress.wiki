@@ -34,6 +34,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##3 Theme Independent Customizing
 
 [[3.1 Creating a custom functions plugin for end users]]  
+[[3.1.a Additional reading on 'Functionality Plugins']]  
 [[3.2 Guide to WP Hooks and Functions]]  
 [[3.3 Remove 'private:' from posttitles]]  
 
@@ -103,5 +104,4 @@ Now I like to search and learn from what I would consider "best practices" or at
 ##10. Customize Wordpress Admin Backend  
 
 [[10.1 Control the use of TinyMCE 'visual' or 'HTML' editor]]  
-
 
