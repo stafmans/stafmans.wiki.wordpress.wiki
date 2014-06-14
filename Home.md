@@ -101,6 +101,10 @@ Now I like to search and learn from what I would consider "best practices" or at
 [[9.a.2 Make Templates to show CPT]]  
 [[9.a.3 Categories and Taxonomy]]  
 
+###9.b Custom Templates
+
+[[9.b.1 Issue resolved: pagination on Genesis Static Front Page]]  
+
 ##10. Customize Wordpress Admin Backend  
 
 [[10.1 Control the use of TinyMCE 'visual' or 'HTML' editor]]  
