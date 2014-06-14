@@ -4,6 +4,12 @@ Frankly, I'm just learning to code, so don't expect any cleverness here. Coming 
 
 Now I like to search and learn from what I would consider "best practices" or at least wise lessons from experienced developers. My goal is to build my own Wordpress Theme and for this I'm gathering 'knowledge'. This Wiki I use to collect all kinds of usefull information for myself and my learning project, and to structure it so I can find it when I need it.
 
+##0 Issues resolved
+
+Her I list resolved issues just to categorize and locate them better later.  
+
+[[0.1 Issue resolved: pagination on Genesis Static Front Page]]  
+
 ##1 General Stuff
 
 [[1.1 CSS Selectors]]  
@@ -103,9 +109,8 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 ###9.b Custom Templates
 
-[[9.b.1 Issue resolved: pagination on Genesis Static Front Page]]  
+###9.c Pagination
 
 ##10. Customize Wordpress Admin Backend  
 
 [[10.1 Control the use of TinyMCE 'visual' or 'HTML' editor]]  
-
