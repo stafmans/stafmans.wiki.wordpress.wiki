@@ -8,7 +8,7 @@ Now I like to search and learn from what I would consider "best practices" or at
 
 Her I list resolved issues just to categorize and locate them better later.  
 
-[[0.1 Issue resolved: pagination on Genesis Static Front Page]]  
+[[0.1 Issue resolved: pagination on Static Front Page]]  
 
 ##1 General Stuff
 
