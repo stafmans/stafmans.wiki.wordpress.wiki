@@ -114,3 +114,5 @@ Her I list resolved issues just to categorize and locate them better later.
 ##10. Customize Wordpress Admin Backend  
 
 [[10.1 Control the use of TinyMCE 'visual' or 'HTML' editor]]  
+
+
