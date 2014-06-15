@@ -30,7 +30,7 @@ Her I list resolved issues just to categorize and locate them better later.
 [[1.a.1 Update Wordpress automatically without FTP]]  
 
 ##1.b Frameworks and Themes Stuff  
-(categorize later)  
+(find a better location for these later)  
 
 [[1.b.1 Genesis and Dynamik combi]]  
 
