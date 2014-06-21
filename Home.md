@@ -27,7 +27,8 @@ Her I list resolved issues just to categorize and locate them better later.
 
 ##1.a General Wordpress Stuff  
 
-[[1.a.1 Update Wordpress automatically without FTP]]  
+[[1.a.1 Update WordPress automatically without FTP]]  
+[[1.a.2 WordPress Load Sequence]]  
 
 ##1.b Frameworks and Themes Stuff  
 (find a better location for these later)  
