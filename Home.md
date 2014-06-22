@@ -1,4 +1,4 @@
-# Stafmans Wordpress Development Wiki
+# Stafmans Wordpress Dev Wiki
 
 Frankly, I'm just learning to code, so don't expect any cleverness here. Coming from mostly configuring Wordpress sites, frameworks, themes, plugins I got interested more and more in "How it really works". It means understanding the code and start developing myself.
 
