@@ -1,0 +1,1 @@
+[go to wiki index page](https://github.com/stafmans/stafmans.wiki.wordpress/wiki)
