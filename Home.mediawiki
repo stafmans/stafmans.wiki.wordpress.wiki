@@ -1,6 +1,6 @@
 # Stafmans WordPress Wiki
 
-___ TOC ___
+___ TOC ___  
 
 Frankly, I'm just learning to code, so don't expect any cleverness here. Coming from mostly configuring Wordpress sites, frameworks, themes, plugins I got interested more and more in "How it really works". It means understanding the code and start developing myself.
 
