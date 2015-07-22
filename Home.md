@@ -26,7 +26,7 @@ Her I list resolved issues just to categorize and locate them better later.
 [[1.10 Use sprintf() in Wordpress]]  
 [[1.11 Using Post Formats and Post Types (intro)]]  
 [[1.12 Start Class or ID names with digits]]  
-[[1.13 Browser Scrollbars]]
+[[1.13 Browser Scrollbars]]  
 [[1.14 Style Switcher]] 
 
 ##1.a General Wordpress Stuff  
