@@ -75,7 +75,7 @@ Her I list resolved issues just to categorize and locate them better later.
 [[5.2 Making Widgets: basics]]  
 [[5.3 Load theme specific widgets]]  
 
-##6 Creating and Implementing Scripts
+##6 Creating and Implementing Scripts  
 [[6.1 Hoveralls jquery plugin in wordpress]]   
 [[6.2 Hover Image Captions]]  
 [[6.3 AJAX content refresh Wordpress]]  
