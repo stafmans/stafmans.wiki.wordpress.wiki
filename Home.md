@@ -93,7 +93,7 @@ Her I list resolved issues just to categorize and locate them better later.
 ##8. Customise Menu
 
 [[8.1 Add Menu Items Before and After wp_nav_menu]]  
-[[8.1.a Menu items before and after in stafmans onepager]]
+[[8.1.a Menu items before and after in stafmans onepager]]  
 [[8.2 Search form in navigation menu]]  
 [[8.3 Logo in navigation menu]]  
 [[8.4 Home and other Items in WP Nav Menu using filters]]  
